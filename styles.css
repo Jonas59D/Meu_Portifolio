@@ -309,6 +309,45 @@ h1 {
     radial-gradient(circle at 90% 80%, var(--secundaria) 0%, transparent 20%);
 }
 
+footer {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-container p {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+}
+
+.social-links a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #00aaff;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
 @keyframes flutuar {
   0%,
   100% {
